@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Md Saad | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+  <!-- Navbar -->
+  <header>
+    <nav class="container nav-bar">
+      <div class="logo">Md Saad</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle">🌙</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section reveal">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Hi, I’m <span class="highlight">Md Saad</span> 👋</h1>
+        <p></p> <!-- Hero typing text will be added by JS -->
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">🚀 View My Work</a>
+          <a href="#contact" class="btn secondary">📬 Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section reveal">
+    <div class="container about-content">
+      <h2>About Me 🧑‍💻</h2>
+      <p>I’m Md Saad, a Full Stack MERN Developer. I specialize in building dynamic web applications using MongoDB, Express, React, and Node.js. I focus on creating solutions that are simple, efficient, and user-friendly.</p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section reveal">
+    <div class="container">
+      <h2>Projects 🚀</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>TO-DO List</h3>
+          <p>Track your daily tasks with add, update, and delete functionality.</p>
+          <a href="#">🔗 GitHub</a>
+        </div>
+        <div class="project-card">
+          <h3>Currency Converter</h3>
+          <p>Convert currencies in real-time with a responsive interface.</p>
+          <a href="#">🔗 GitHub</a>
+        </div>
+        <div class="project-card">
+          <h3>Stone-Paper-Scissors</h3>
+          <p>A quick and fun game built with JavaScript.</p>
+          <a href="#">🔗 GitHub</a>
+        </div>
+        <div class="project-card">
+          <h3>Blogging Platform</h3>
+          <p>MERN app for creating, editing, and publishing blogs.</p>
+          <a href="#">🔗 GitHub</a>
+        </div>
+        <div class="project-card">
+          <h3>Tic-Tac-Toe</h3>
+          <p>Classic interactive two-player browser game.</p>
+          <a href="#">🔗 GitHub</a>
+        </div>
+        <div class="project-card">
+          <h3>News Brew</h3>
+          <p>Aggregates real-time news from multiple sources dynamically.</p>
+          <a href="#">🔗 GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume" class="section reveal">
+    <div class="container">
+      <h2>📄 Resume</h2>
+      <div class="resume-links">
+        <a href="resume.pdf" download class="btn primary">📥 Download Resume</a>
+        <a href="https://drive.google.com/file/d/1JE70Qj_fKi2gwlabEe-be63hKFgbQJli/view?usp=drive_link" target="_blank" class="btn secondary">🌐 View Online</a>
+      </div>
+
+      <div class="resume-card experience-card">
+        <h3>Experience</h3>
+        <div class="experience-item">
+          <div class="exp-left">
+            <h4>Full Stack Web Developer Intern</h4>
+            <p class="company">Zidio Development</p>
+            <p class="duration">Jan 2025 - Apr 2025</p>
+          </div>
+          <div class="exp-right">
+            <ul>
+              <li>Built a MERN blogging platform with CRUD functionality.</li>
+              <li>Implemented JWT authentication and secure routes.</li>
+              <li>Designed MongoDB schemas and RESTful APIs.</li>
+              <li>Created responsive interfaces using React.js.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>Certifications</h3>
+        <div class="experience-item">
+          <div class="exp-left">
+            <h4>Quantitative Research Virtual Experience Program</h4>
+            <p class="company">JPMorgan Chase & Co. (Forage)</p>
+            <p class="duration">2025</p>
+          </div>
+          <div class="exp-right">
+            <ul>
+              <li>Hands-on experience in quantitative research and loan analysis.</li>
+              <li>Worked on predictive modeling tasks and data interpretation.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section reveal">
+    <div class="container">
+      <h2>Skills ⚡</h2>
+      <div class="skills-grid">
+        <div class="skill-chip">JavaScript</div>
+        <div class="skill-chip">TypeScript</div>
+        <div class="skill-chip">HTML</div>
+        <div class="skill-chip">CSS</div>
+        <div class="skill-chip">React.js</div>
+        <div class="skill-chip">Next.js</div>
+        <div class="skill-chip">Node.js</div>
+        <div class="skill-chip">Express.js</div>
+        <div class="skill-chip">Redux</div>
+        <div class="skill-chip">Bootstrap</div>
+        <div class="skill-chip">MongoDB</div>
+        <div class="skill-chip">VS Code</div>
+        <div class="skill-chip">GitHub</div>
+        <div class="skill-chip">npm</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <!-- <section id="contact" class="section reveal">
+    <div class="container contact-content">
+      <h2>Contact Me 📬</h2>
+      <form action="https://formspree.io/f/your-form-id" method="POST" class="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary">Send</button>
+      </form>
+      <p>Or connect with me:</p>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/mdsaad220" target="_blank">LinkedIn</a>
+        <a href="https://github.com/md-saad220" target="_blank">GitHub</a>
+        <a href="mailto:mdsaad911044@gmail.com">Email</a>
+      </div>
+    </div>
+  </section> -->
+
+<!-- Contact Section -->
+<section id="contact" class="section reveal">
+  <div class="container contact-content">
+    <h2>Contact Me 📬</h2>
+    <form action="https://formspree.io/f/xnnbagea" method="POST" class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn primary">Send</button>
+    </form>
+    <p>Or connect with me:</p>
+    <div class="contact-links">
+      <a href="https://www.linkedin.com/in/mdsaad220" target="_blank">LinkedIn</a>
+      <a href="https://github.com/md-saad220" target="_blank">GitHub</a>
+      <a href="mailto:mdsaad911044@gmail.com">Email</a>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+  <!-- Footer -->
+  <footer class="footer reveal">
+    <div class="container footer-content">
+      <p>© 2025 Md Saad | Full Stack MERN Developer</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/mdsaad220" target="_blank" class="social-link">
+          <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn" />
+        </a>
+        <a href="https://github.com/md-saad220" target="_blank" class="social-link">
+          <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub" />
+        </a>
+        <a href="mailto:mdsaad911044@gmail.com" class="social-link">
+          <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/mail-dot-ru.svg" alt="Email" />
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
